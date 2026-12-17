@@ -1,0 +1,13 @@
+.env*
+*.sqlite*
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+.env*
+*.sqlite*
+*.zip
+*.ipynb
+.ipynb_checkpoints/
+__pycache__/
+*.pyc

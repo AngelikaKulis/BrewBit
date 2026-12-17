@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrewBit · Ranking baristów</title>
+<link rel="stylesheet" href="cafe.css">
+<script defer src="cafe.js"></script>
+</head>
+<body>
+<header>
+<a class="logo" href="#ranking"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1 9h18v2h4v6h-4v2h-2v2H4v-2H1zm2 2v7h13v-7zm16 2v2h2v-2zM5 22h11v2H5zM8 3h2v3h2v2H9V6H8zm5-3h2v4h-2v3h-2V3h2z" fill-rule="evenodd"/></svg>BrewBit</a>
+<nav><a href="#ranking">Ranking</a><a href="#historia">Historia</a><a href="#gra">Jak grać?</a></nav>
+<span id="status">Łączenie</span><button id="theme" aria-label="Włącz tryb nocny">☾</button>
+</header>
+<main>
+<section id="ranking">
+<div class="scene">
+<img class="room dayRoom" alt="" src="day.png">
+<img class="room nightRoom" alt="" src="night.png">
+<div class="rain"></div><div class="steam">∿</div>
+<h1>Ranking baristów</h1>
+<div id="stats"><span>— graczy</span><span>— gier</span><span>Rekord —</span></div>
+<div class="podium">
+<div class="step second"><div class="cup"></div><div class="block"><i>2</i><b>—</b><span></span></div></div>
+<div class="step first"><div class="cup"></div><div class="block"><i>1</i><b>—</b><span></span></div></div>
+<div class="step third"><div class="cup"></div><div class="block"><i>3</i><b>—</b><span></span></div></div>
+</div></div>
+<div class="content">
+<div class="row"><h2 id="heading">Wszyscy gracze</h2><button class="refresh" aria-label="Odśwież ranking" title="Odśwież ranking">↻</button><small id="time"></small></div>
+<p role="status" id="notice"></p>
+<table><thead><tr><th>Miejsce</th><th>Gracz</th><th>Gry</th><th>Rekord</th></tr></thead><tbody id="players"></tbody></table>
+<p class="hint">Liczy się najlepszy wynik każdego gracza. Przy remisie decyduje kolejność identyfikatorów.</p>
+</div></section>
+<section hidden id="historia" class="content">
+<div class="row"><h2>Historia rozgrywek</h2><button class="refresh" aria-label="Odśwież historię">↻</button></div>
+<p>Ostatnie 50 gier · czas w Polsce</p>
+<p role="status" id="message"></p>
+<table><thead><tr><th>Nr</th><th>Gracz</th><th>Wynik</th><th>Data i godzina</th></tr></thead><tbody id="games"></tbody></table>
+</section>
+<section hidden id="gra" class="content">
+<h2>Jak grać?</h2>
+<p>Naciśnij <b>A</b>, żeby zacząć grę.</p>
+<p>Po odliczaniu na ekranie pojawi się litera lub strzałka. Naciśnij przycisk z tą samą literą albo przechyl płytkę w stronę, którą pokazuje strzałka.</p>
+<div class="keys">
+<div><kbd>A</kbd><b>Zmiel kawę</b>Naciśnij A</div>
+<div><kbd>B</kbd><b>Spień mleko</b>Naciśnij B</div>
+<div><kbd>←</kbd><b>Nalej espresso</b>Przechyl w lewo</div>
+<div><kbd>→</kbd><b>Dolej mleka</b>Przechyl w prawo</div>
+</div>
+<p>Liczy się pierwszy ruch. Potem puść przycisk lub ustaw płytkę z powrotem poziomo.</p>
+<p>Przed tobą <b>12 rund</b>. W każdej masz trochę mniej czasu na ruch. W pierwszej masz 2 sekundy, w ostatniej niecałą sekundę.</p>
+<h3>Jak zdobywać punkty?</h3>
+<p>Za dobry ruch dostajesz <b>10 punktów</b>. Każdy kolejny bez pomyłki daje o punkt więcej, aż dojdziesz do 15 punktów za ruch.</p>
+<p>Za pomyłkę lub spóźnienie tracisz <b>5 punktów</b>. Kolejną serię znów zaczynasz od 10. W całej grze możesz zdobyć <b>165 punktów</b>.</p>
+<h3>Wynik i ranking</h3>
+<p>Po ostatniej rundzie na ekranie pojawi się twój wynik. Gdy zniknie, naciśnij <b>A</b>, żeby zagrać jeszcze raz, albo <b>B</b>, żeby sprawdzić, kto jest w pierwszej trójce.</p>
+<p>Ranking na płytce działa, gdy podłączysz ją przez USB do komputera z dostępem do internetu i uruchomisz na nim BrewBit.</p>
+<a href="#ranking">Wróć do rankingu →</a>
+</section>
+</main>
+<footer>BrewBit · micro:bit <span id="mode"></span></footer>
+</body></html>
